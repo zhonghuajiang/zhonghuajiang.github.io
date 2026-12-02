@@ -21,6 +21,7 @@ I am a second-year PhD student (fourth-year of Master-PhD Continuous Program) in
 
 
 # 🔥 News
+- *2026.12*: &nbsp;🎉🎉 1 paper accepted to AAAI 2027.
 - *2026.08*: &nbsp;🎉🎉 1 paper accepted to EMNLP 2026 Main.
 - *2026.07*: &nbsp;🎉🎉 1 paper accepted to ACM MM 2026 <span style="color:red">**Oral**</span>!
 - *2026.05*: &nbsp;🎉🎉 1 paper accepted to IJCAI 2026 <span style="color:red">**Oral**</span>!
@@ -107,7 +108,7 @@ Yiyun Zhou, Jingwei Shi, Mingjing Xu, **Zhonghua Jiang**, Jingyuan Chen
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Arxiv</div><img src='images/SARe.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">AAAI 2027</div><img src='images/SARe.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [SARe: Structure-Aware Large-Scale 3D Fragment Reassembly](https://cyber-loafing.github.io/SARe/)  
