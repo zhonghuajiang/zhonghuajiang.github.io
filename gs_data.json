@@ -1,28 +1,28 @@
 {
   "name": "Zhonghua Jiang",
   "scholar_id": "VsZaHKIAAAAJ",
-  "citedby": 236,
+  "citedby": 243,
   "publications": {
     "VsZaHKIAAAAJ:9yKSN-GCB0IC": {
       "author_pub_id": "VsZaHKIAAAAJ:9yKSN-GCB0IC",
       "bib": {
         "title": "TaoAvatar: Real-Time Lifelike Full-Body Talking Avatars for Augmented Reality via 3D Gaussian Splatting"
       },
-      "num_citations": 73
+      "num_citations": 75
     },
     "VsZaHKIAAAAJ:u-x6o8ySG0sC": {
       "author_pub_id": "VsZaHKIAAAAJ:u-x6o8ySG0sC",
       "bib": {
         "title": "Gaussiantalker: Speaker-specific talking head synthesis via 3d gaussian splatting"
       },
-      "num_citations": 63
+      "num_citations": 66
     },
     "VsZaHKIAAAAJ:2osOgNQ5qMEC": {
       "author_pub_id": "VsZaHKIAAAAJ:2osOgNQ5qMEC",
       "bib": {
         "title": "MadaKV: Adaptive Modality-Perception KV Cache Eviction for Efficient Multimodal Long-Context Inference"
       },
-      "num_citations": 29
+      "num_citations": 30
     },
     "VsZaHKIAAAAJ:d1gkVwhDpl0C": {
       "author_pub_id": "VsZaHKIAAAAJ:d1gkVwhDpl0C",
@@ -64,7 +64,7 @@
       "bib": {
         "title": "RetentiveKV: State-Space Memory for Uncertainty-Aware Multimodal KV Cache Eviction"
       },
-      "num_citations": 2
+      "num_citations": 3
     },
     "VsZaHKIAAAAJ:WF5omc3nYNoC": {
       "author_pub_id": "VsZaHKIAAAAJ:WF5omc3nYNoC",
@@ -95,5 +95,5 @@
       "num_citations": 0
     }
   },
-  "updated": "2026-11-19T07:44:41.954751+00:00"
+  "updated": "2026-12-03T10:19:56.720422+00:00"
 }
