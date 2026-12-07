@@ -1,21 +1,21 @@
 {
   "name": "Zhonghua Jiang",
   "scholar_id": "VsZaHKIAAAAJ",
-  "citedby": 243,
+  "citedby": 249,
   "publications": {
     "VsZaHKIAAAAJ:9yKSN-GCB0IC": {
       "author_pub_id": "VsZaHKIAAAAJ:9yKSN-GCB0IC",
       "bib": {
         "title": "TaoAvatar: Real-Time Lifelike Full-Body Talking Avatars for Augmented Reality via 3D Gaussian Splatting"
       },
-      "num_citations": 75
+      "num_citations": 76
     },
     "VsZaHKIAAAAJ:u-x6o8ySG0sC": {
       "author_pub_id": "VsZaHKIAAAAJ:u-x6o8ySG0sC",
       "bib": {
         "title": "Gaussiantalker: Speaker-specific talking head synthesis via 3d gaussian splatting"
       },
-      "num_citations": 66
+      "num_citations": 67
     },
     "VsZaHKIAAAAJ:2osOgNQ5qMEC": {
       "author_pub_id": "VsZaHKIAAAAJ:2osOgNQ5qMEC",
@@ -57,7 +57,7 @@
       "bib": {
         "title": "PureKV: Plug-and-Play KV Cache Optimization with Spatial-Temporal Sparse Attention for Vision-Language Large Models"
       },
-      "num_citations": 7
+      "num_citations": 8
     },
     "VsZaHKIAAAAJ:eQOLeE2rZwMC": {
       "author_pub_id": "VsZaHKIAAAAJ:eQOLeE2rZwMC",
@@ -71,21 +71,21 @@
       "bib": {
         "title": "AB: Adaptive Asymmetric Adapter for Alleviating Branch Bias in Vision-Language Image Classification with Few-Shot Learning"
       },
-      "num_citations": 1
+      "num_citations": 2
     },
     "VsZaHKIAAAAJ:Y0pCki6q_DkC": {
       "author_pub_id": "VsZaHKIAAAAJ:Y0pCki6q_DkC",
       "bib": {
         "title": "Beyond Student: An Asymmetric Network for Neural Network Inheritance"
       },
-      "num_citations": 1
+      "num_citations": 2
     },
     "VsZaHKIAAAAJ:W7OEmFMy1HYC": {
       "author_pub_id": "VsZaHKIAAAAJ:W7OEmFMy1HYC",
       "bib": {
         "title": "SARe: Structure-Aware Large-Scale 3D Fragment Reassembly"
       },
-      "num_citations": 0
+      "num_citations": 1
     },
     "VsZaHKIAAAAJ:ufrVoPGSRksC": {
       "author_pub_id": "VsZaHKIAAAAJ:ufrVoPGSRksC",
@@ -95,5 +95,5 @@
       "num_citations": 0
     }
   },
-  "updated": "2026-12-04T17:05:05.795393+00:00"
+  "updated": "2026-12-07T21:57:11.300023+00:00"
 }
