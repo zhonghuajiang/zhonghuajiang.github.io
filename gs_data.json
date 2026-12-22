@@ -1,7 +1,7 @@
 {
   "name": "Zhonghua Jiang",
   "scholar_id": "VsZaHKIAAAAJ",
-  "citedby": 250,
+  "citedby": 251,
   "publications": {
     "VsZaHKIAAAAJ:9yKSN-GCB0IC": {
       "author_pub_id": "VsZaHKIAAAAJ:9yKSN-GCB0IC",
@@ -22,7 +22,7 @@
       "bib": {
         "title": "MadaKV: Adaptive Modality-Perception KV Cache Eviction for Efficient Multimodal Long-Context Inference"
       },
-      "num_citations": 30
+      "num_citations": 31
     },
     "VsZaHKIAAAAJ:d1gkVwhDpl0C": {
       "author_pub_id": "VsZaHKIAAAAJ:d1gkVwhDpl0C",
@@ -95,5 +95,5 @@
       "num_citations": 0
     }
   },
-  "updated": "2026-12-17T15:09:52.410968+00:00"
+  "updated": "2026-12-22T15:56:07.517786+00:00"
 }
